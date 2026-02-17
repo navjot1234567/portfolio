@@ -1,0 +1,226 @@
+*{
+   margin: 0px;
+   /* background-color: #44444E; */
+   background-color: black;
+}
+.navbar{
+   padding: 20px 0px;
+   background-color: black;
+   color: #5f5f6e;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   font-size: large;
+   font-family: 'Arial';
+   position: sticky;
+   top: 0px;
+}
+.navbar p{
+   margin: 0px 50px;
+   background-color: black;
+   cursor: pointer;
+}
+.navbar p:hover{
+   color: palevioletred;
+}
+
+.navbar2{
+   display: flex;
+   font-weight: bold;
+   flex-direction: column;
+   align-items: center;
+   color: #5f5f6e;;
+   margin-top: 50px;
+}
+
+.navbar2 h1{
+   font-family: 'Arial';
+   font-size: 50px;
+   color: palevioletred;
+}
+
+.navbar2 p{
+   font-family: 'calibri light';
+   font-weight: lighter;
+   font-size: larger;
+   color: white;
+}
+
+.img{
+   height: 150px;
+   width: 150px;
+   border: 2px solid black;
+   border-radius: 100%;
+}
+
+.intro{
+   font-size: x-large;
+   font-family: 'calibri light';
+   font-weight: lighter;
+   width: 80%;
+   text-align: center;
+   margin-top: 50px;
+}
+.exp{
+ color: palevioletred;
+   width: 80%;
+   font-family: 'calibri light';
+   font-weight: lighter;
+   font-size: x-large;
+   margin: auto;
+   margin-top: 100px;
+   text-align: center;
+}
+ .job{
+   color:#5f5f6e ;
+ }
+   
+  
+.navbar3 {
+   width: 80%;
+   font-family: 'calibri light';
+   font-weight: lighter;
+   font-size: x-large;
+   color:  #5f5f6e;
+   margin: auto;
+   margin-top: 100px;
+   text-align: center;
+}
+.navbar3 h1{
+   color: palevioletred;
+}
+.navbar4 {
+   width: 80%;
+   font-family: 'calibri light';
+   font-weight: lighter;
+   font-size: x-large;
+   color: white;
+   margin: auto;
+   margin-top: 100px;
+   text-align: center;
+}
+.navbar4 h1{
+   color: palevioletred ;
+}
+.skills h3 {
+   color: palevioletred  ;
+}
+
+.skills{
+   margin-top: 30px;
+   text-align: left;
+}
+.techgrid{
+   display: grid;
+   grid-template-columns: auto auto auto;
+   margin-bottom: 20px;
+   color: #5f5f6e;
+}
+.techgrid div{
+   border: 2px solid #5f5f6e;
+   margin: 5px;
+}
+.softgrid{
+   display: grid;
+   grid-template-columns: auto auto auto;
+   color:#5f5f6e;
+}
+.softgrid div{
+   border: 2px solid #5f5f6e;
+   margin: 5px;
+} 
+.navbar5{
+   width: 80%;
+   font-family:'calibri light' ;
+   font-weight: lighter;
+   font-size: x-large;
+   color: #5f5f6e;
+   margin: auto;
+   margin-top: 100px;
+   text-align: center;
+}
+.navbar5 h1{
+   color: palevioletred;
+}
+.certificate{
+   margin-top: 30px;
+}
+.certificate div{
+   text-align: left;
+   border: 2px solid  #5f5f6e ;
+   margin: 8px 0px;
+}
+.contact{
+   width: 100%;
+   font-family:'calibri light' ;
+   font-size: x-large;
+   color: palevioletred;
+   display: flex;
+   justify-content: space-around;
+   align-items: center;
+   padding-top: 80px;
+   padding-bottom: 50px;
+   background-color: #5f5f6e;
+   margin-top: 50px;
+}
+
+.contact span {
+   font-size: x-large;
+   color: black;
+   background-color: #5f5f6e;
+   font-weight: bold;
+}
+.contact div{
+   background-color: #5f5f6e;
+}
+
+.social{
+   font-size: xx-large;
+   display: flex;
+   background-color: transparent;
+}
+.social a{
+   background-color: transparent;
+}
+.social a i{
+   background-color: #5f5f6e;
+   color: black;
+   margin-left: 10px;
+}
+
+
+@media (min-width : 700px){
+   .navbar div{
+      display: flex;
+   }
+   #collapse{
+      display: none;
+   }
+}
+
+@media (max-width : 700px){
+   .navbar div{
+      display: flex;
+      flex-direction: column;
+      border-bottom: 2px solid white;
+      position: absolute;
+      top : 60px;
+      width: 100%;
+      align-items: center;
+      gap: 20px;
+      font-size: x-large;
+      /* padding-top: 50px; */
+      height: 0px;
+      overflow: hidden;
+      transition: all 0.3s;
+   }
+   #collapse{
+      font-size: x-large;
+   }
+   .techgrid{
+      grid-template-columns: auto auto;
+   }
+   .softgrid{
+      grid-template-columns: auto auto;
+   }
+}
